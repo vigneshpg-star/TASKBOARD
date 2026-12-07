@@ -1,0 +1,170 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #f5f6fa;
+    color: #333;
+}
+header {
+    background: #015841;
+    color: white;
+    text-align: center;
+    padding: 18px;
+}
+
+header h1 {
+    font-size: 23px;
+    margin-bottom: 7px;
+}
+
+
+body.dark {
+    background: #0e0e10;
+    color: white;
+}
+
+body.dark .toolbar,
+body.dark .task-card {
+    background: #2c2c40;
+    color: rgb(226, 215, 215);
+}
+
+body.dark .column {
+    background: #25253a;
+}
+
+body.dark input,
+body.dark select {
+    background: #38384e;
+    color: rgb(222, 222, 222);
+}
+
+
+
+.toolbar {
+    background: white;
+    padding: 13px;
+    border-radius: 7px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-bottom: 20px;
+}
+
+input, select, button {
+    padding: 8px;
+    font-size: 12px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+input {
+    flex: 1;
+    min-width: 120px;
+}
+
+button {
+    background: #003a2b;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #058c68;
+}
+
+.board {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+}
+
+.column {
+    background: #e9eaf2;
+    padding: 12px;
+    border-radius: 7px;
+    min-height: 250px;
+}
+
+.column h2 {
+    font-size: 15px;
+    margin-bottom: 13px;
+    display: flex;
+    justify-content: space-between;
+}
+
+.count-badge {
+    background: white;
+    padding: 3px 8px;
+    border-radius: 15px;
+    font-size: 11px;
+}
+
+
+.task-list {
+    display: flex;
+    flex-direction: column;
+    gap: 9px;
+}
+
+.task-card {
+    background: white;
+    padding: 11px;
+    border-radius: 6px;
+    transition: 0.3s;
+}
+
+.task-card:hover {
+    box-shadow: 0 3px 8px #02432c;
+}
+
+.task-title {
+    font-size: 13px;
+    font-weight: bold;
+    margin-bottom: 8px;
+    cursor: pointer;
+    overflow-wrap: anywhere;
+}
+
+
+.priority {
+    display: inline-block;
+    padding: 4px 8px;
+    border-radius: 12px;
+    font-size: 10px;
+}
+
+.priority-low {
+    background: #d8f3dc;
+    color: green;
+}
+
+.priority-medium {
+    background: #fff0cc;
+    color: #a66a00;
+}
+
+.priority-high {
+    background: #fbdada;
+    color: red;
+}
+
+.created-time {
+    font-size: 10px;
+    color: gray;
+    margin: 7px 0;
+}
+
+
+.card-actions button {
+    padding: 6px;
+    font-size: 10px;
+}.completed .task-title {
+    text-decoration: line-through;
+}
+.empty-state {
+    text-align: center;
+    color: rgb(59, 61, 61);
+    font-size: 12px;
+    padding: 30px 5px;
+}
+

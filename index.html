@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TASK BOARD</title>
+    <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+    
+     <header>
+        <h1>Interactive Task Board</h1>
+        <p id="task-summary">Total: 0 | Done: 0</p>
+    </header>
+
+    <main>
+        <section class="toolbar">
+
+            <input type="text" id="task-title"
+                placeholder="Enter task title">
+
+            <select id="task-priority">
+                <option value="Low">Low</option>
+                <option value="Medium" selected>Medium</option>
+                <option value="High">High</option>
+            </select>
+
+            <button id="add-task">Add Task</button>
+
+            <input type="text" id="search-input"
+                placeholder="Search tasks">
+
+            <select id="priority-filter">
+                <option value="All">All Priorities</option>
+                <option value="Low">Low</option>
+                <option value="Medium">Medium</option>
+                <option value="High">High</option>
+            </select>
+
+            <button id="dark-mode">Dark Mode</button>
+
+        </section>
+
+        <section class="board" id="board">
+             <div class="column" data-status="todo">
+                <h2>To Do <span class="count-badge">0</span></h2>
+                <div class="task-list" id="todo-list">
+                    <p class="empty-state">No tasks here yet</p>
+                </div>
+            </div>
+
+            <div class="column" data-status="progress">
+                <h2>In Progress <span class="count-badge">0</span></h2>
+                <div class="task-list" id="progress-list">
+                    <p class="empty-state">No tasks here yet</p>
+                </div>
+            </div>
+
+            <div class="column" data-status="done">
+                <h2>Done <span class="count-badge">0</span></h2>
+                <div class="task-list" id="done-list">
+                    <p class="empty-state">No tasks here yet</p>
+                </div>
+            </div>
+
+
+
+
+        </section>
+    </main>
+    <script src="script.js"></script>
+    
+</body>
+</html>
